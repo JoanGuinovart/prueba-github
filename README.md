@@ -154,6 +154,6 @@ prueba-github/
 
 Hecho con 💜 para **URBOTS · Asociación de Robótica · URV**
 
-<sub>Made by <a href="https://github.com/juniorgp-glitch">@juniorgp-glitch</a></sub>
+<sub>Made by <b>John Jairo Gutierrez Posada</b> · <a href="https://github.com/juniorgp-glitch">@juniorgp-glitch</a></sub>
 
 </div>
